@@ -1,20 +1,20 @@
 {
-  "name": "huaweicloudsdkimage",
-  "package": "huaweicloudsdkimage",
-  "version": "1.0.0",
-  "title": "مكتبة huaweicloudsdkimage — مكتبة huaweicloudsdkimage للغة APL للغة APL",
-  "description": "مكتبة huaweicloudsdkimage للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkimage.",
-  "entry": "huaweicloudsdkimage_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "huaweicloudsdkimage"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "huaweicloudsdkimage"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdkimage"
+ "name": "huaweicloudsdkimage",
+ "package": "huaweicloudsdkimage",
+ "version": "1.0.0",
+ "title": "مكتبة huaweicloudsdkimage للغة APL",
+ "description": "مكتبة huaweicloudsdkimage للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkimage.",
+ "entry": "huaweicloudsdkimage_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "huaweicloudsdkimage"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "huaweicloudsdkimage"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdkimage"
 }
