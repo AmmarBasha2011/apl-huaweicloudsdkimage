@@ -3,7 +3,7 @@
  "package": "huaweicloudsdkimage",
  "version": "1.0.0",
  "title": "مكتبة huaweicloudsdkimage للغة APL",
- "description": "مكتبة huaweicloudsdkimage للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkimage.",
+ "description": "إدارة صور الأنظمة السحابية من هواوي بأسماء عربية: المناطق وحدود الصور.",
  "entry": "huaweicloudsdkimage_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
